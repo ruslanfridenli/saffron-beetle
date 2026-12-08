@@ -54,3 +54,4 @@
 - patch 51 — saffron beetle — color forge
 - patch 52 — saffron beetle — color forge
 - patch 53 — saffron beetle — color forge
+- patch 54 — saffron beetle — color forge
