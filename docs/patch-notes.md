@@ -36,3 +36,4 @@
 - patch 33 — saffron beetle — color forge
 - patch 34 — saffron beetle — color forge
 - patch 35 — saffron beetle — color forge
+- patch 36 — saffron beetle — color forge
