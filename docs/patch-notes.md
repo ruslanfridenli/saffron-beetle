@@ -99,3 +99,4 @@
 - patch 42 — saffron beetle — color forge
 - patch 43 — saffron beetle — color forge
 - patch 44 — saffron beetle — color forge
+- patch 45 — saffron beetle — color forge
