@@ -80,3 +80,4 @@
 - patch 21 — saffron beetle — color forge
 - patch 22 — saffron beetle — color forge
 - patch 23 — saffron beetle — color forge
+- patch 24 — saffron beetle — color forge
