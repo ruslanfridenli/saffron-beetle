@@ -66,3 +66,4 @@
 - patch 63 — saffron beetle — color forge
 - patch 64 — saffron beetle — color forge
 - patch 9 — saffron beetle — color forge
+- patch 10 — saffron beetle — color forge
