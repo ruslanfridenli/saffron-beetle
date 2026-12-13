@@ -182,3 +182,4 @@
 - patch 80 — saffron beetle — color forge
 - patch 81 — saffron beetle — color forge
 - patch 82 — saffron beetle — color forge
+- patch 83 — saffron beetle — color forge
