@@ -132,3 +132,4 @@
 - patch 23 — saffron beetle — color forge
 - patch 24 — saffron beetle — color forge
 - patch 25 — saffron beetle — color forge
+- patch 26 — saffron beetle — color forge
