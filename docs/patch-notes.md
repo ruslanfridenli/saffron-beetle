@@ -191,3 +191,4 @@
 - patch 89 — saffron beetle — color forge
 - patch 90 — saffron beetle — color forge
 - patch 91 — saffron beetle — color forge
+- patch 92 — saffron beetle — color forge
