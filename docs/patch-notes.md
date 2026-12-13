@@ -277,3 +277,4 @@
 - patch 185 — saffron beetle — color forge
 - patch 191 — saffron beetle — color forge
 - patch 192 — saffron beetle — color forge
+- patch 193 — saffron beetle — color forge
