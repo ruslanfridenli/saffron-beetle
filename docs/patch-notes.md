@@ -307,3 +307,4 @@
 - patch 220 — saffron beetle — color forge
 - patch 221 — saffron beetle — color forge
 - patch 222 — saffron beetle — color forge
+- patch 223 — saffron beetle — color forge
