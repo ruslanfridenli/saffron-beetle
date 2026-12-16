@@ -506,3 +506,4 @@
 - patch 39 — saffron beetle — color forge
 - patch 40 — saffron beetle — color forge
 - patch 41 — saffron beetle — color forge
+- patch 42 — saffron beetle — color forge
