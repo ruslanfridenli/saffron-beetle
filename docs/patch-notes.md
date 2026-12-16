@@ -578,3 +578,4 @@
 - patch 64 — saffron beetle — color forge
 - patch 65 — saffron beetle — color forge
 - patch 66 — saffron beetle — color forge
+- patch 67 — saffron beetle — color forge
