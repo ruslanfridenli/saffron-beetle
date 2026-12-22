@@ -690,3 +690,4 @@
 - patch 46 — saffron beetle — color forge
 - patch 47 — saffron beetle — color forge
 - patch 53 — saffron beetle — color forge
+- patch 54 — saffron beetle — color forge
