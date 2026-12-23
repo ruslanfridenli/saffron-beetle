@@ -805,3 +805,4 @@
 - patch 93 — saffron beetle — color forge
 - patch 94 — saffron beetle — color forge
 - patch 95 — saffron beetle — color forge
+- patch 96 — saffron beetle — color forge
