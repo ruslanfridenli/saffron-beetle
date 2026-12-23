@@ -796,3 +796,4 @@
 - patch 78 — saffron beetle — color forge
 - patch 79 — saffron beetle — color forge
 - patch 80 — saffron beetle — color forge
+- patch 81 — saffron beetle — color forge
