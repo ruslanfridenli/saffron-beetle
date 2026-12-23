@@ -815,3 +815,4 @@
 - patch 103 — saffron beetle — color forge
 - patch 104 — saffron beetle — color forge
 - patch 105 — saffron beetle — color forge
+- patch 106 — saffron beetle — color forge
